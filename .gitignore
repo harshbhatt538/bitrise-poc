@@ -9,5 +9,10 @@
 .cxx/
 app/build/
 app/release/
+
+# Signing credentials — never commit keystores or passwords
+*.keystore
+*.jks
+keystore.properties
 bitrise.yml
 Bitrise Learning Roadmap - Google Gemini.pdf
